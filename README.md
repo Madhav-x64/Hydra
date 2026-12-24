@@ -8,4 +8,4 @@ feel free to make modifications and suggest improvements
 before closing all te lids make sure everything is working 
 place sensor near the plants so tat the can give the most accurate reading
 for the pipong of water use any hose that fits the pump you are using and cut it in such a way that watwr can reach the region in which the plant is places
-do not place the water pipes directly near the the sensor cause that will ensure that a very little amt of awter eaches your plant. 
+do not place the water pipes directly near the the sensor cause that will ensure that a very little amt of water eaches your plant. 
